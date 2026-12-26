@@ -2,19 +2,84 @@
 
 Copyright (c) 2026 満俺電池
 
-本ソフトウェア（以下「本プロジェクト」）の利用・改変・公開について、以下の条件を定めます。
+---
 
-1. **許可されること（非商用利用・改変）**
-   個人的な利用、学習、および非商用目的での複製・改変は自由に行えます。
+## 日本語版（正本）
 
-2. **商用利用の禁止**
-   著作権者の事前の書面による許可なく、本プロジェクト（またはその改変版）を商用利用すること（有料サービスへの組み込み、広告収益を得るサイトでの運用、企業・団体での業務利用など）を禁止します。
+本ライセンスは、本ソフトウェアおよび関連するすべてのファイル・ドキュメント（以下「本プロジェクト」）の利用、複製、改変、再配布、および公開に関する条件を定めるものです。本プロジェクトを利用・改変・公開した時点で、本ライセンスのすべての条項に同意したものとみなします。
 
-3. **改変版のソースコード開示義務（コピーレフト）**
-   本プロジェクトを改変したものを再配布する場合、またはネットワーク越しに第三者へ公開・提供する場合（Webサービスやプロキシとしての運用を含む）は、以下のすべてを満たす必要があります。
-   - 改変後の完全なソースコードを、本ライセンスと同一の条件で無償公開すること
-   - 元の著作権者（満俺電池）のクレジット表記と、本リポジトリへのリンクを明記すること
+### 1. 許可される行為（非商用利用・改変）
+以下の行為は、非商用目的に限り、事前の許可なく自由に行うことができます。
+- 個人的な利用、学習、検証、研究目的での実行および閲覧
+- 本プロジェクトの複製、改変、および派生ソフトウェアの作成
+- 非商用目的での再配布、またはネットワークを通じた第三者への公開・提供（ただし第 3 条の条件をすべて満たす必要があります）
 
-4. **免責事項**
-   本ソフトウェアは「現状のまま」提供され、作者は動作保証や、利用によって生じた損害について一切の責任を負いません。<br>
-   ライセンスは予告無く更新されることがあります。
+### 2. 商用利用の禁止
+著作権者（満俺電池）の事前の書面（メール等の電子的手段を含む）による明示的な許可なく、本プロジェクトまたはその改変版を直接的・間接的を問わず商用目的で利用することを禁止します。商用利用には以下が含まれますが、これらに限定されません。
+- 本プロジェクトを有料で販売・提供すること、または有料サービス・サブスクリプション・会員限定サービスへ組み込むこと
+- 広告（アフィリエイト、バナー広告等）の掲載、投げ銭、スポンサー収益など、金銭的利益を得ることを目的としたサイト・サービスでの運用
+- 企業、法人、個人事業主、その他営利・非営利を問わない団体における業務利用（社内ツールとしての運用や顧客への提供を含む）
+
+### 3. ソースコード開示義務およびクレジット表記（ネットワーク・コピーレフト）
+本プロジェクトの全部または一部（改変の有無を問いません）を**再配布する場合**、または**ネットワーク越しに第三者へ公開・提供する場合**（Web サービス、Web プロキシ、API サーバー、ホスティング等としての運用を含みます）は、以下の条件を**すべて**満たす必要があります。
+1. **完全なソースコードの無償公開**
+   - 実際に配布または運用しているバージョンと一致する完全なソースコード（ビルドやデプロイに必要な設定ファイル・スクリプト等を含む）を、第三者が無償かつ容易に取得できる形（GitHub 等の公開リポジトリなど）で公開すること。
+   - 公開するソースコードにも、本ライセンスと同一のライセンス条件を適用すること。
+   - ソースコードを意図的に難読化・圧縮した状態のみを公開し、改変・解析を実質的に妨げる形での公開は、ソースコード開示義務を満たさないものとします。
+2. **著作権表示およびリンクの明記**
+   - 元の著作権者である「満俺電池」のクレジット表記、本ライセンスの全文、および元のリポジトリへのリンクを、配布物内および公開サービスの利用者が確認できる場所（フッター、設定画面、README 等）に明記すること。
+3. **改変箇所の明示**
+   - 本プロジェクトを改変した場合は、元のプロジェクトから改変を行った旨を明記すること。
+
+### 4. 権利の終了
+本ライセンスのいずれかの条項に違反した場合、本ライセンスによって付与されたすべての権利は自動的に終了します。著作権者からの通知後、速やかに違反状態を是正し、該当する配布物または公開サービスを停止する必要があります。
+
+### 5. 免責事項および無保証
+- 本プロジェクトは「現状のまま（AS IS）」で提供され、明示・黙示を問わず、商品性、特定目的への適合性、権利の非侵害、動作の継続性や安全性について一切の保証を行いません。
+- 本プロジェクトの利用、利用不能、または改変・運用によって生じたいかなる直接的・間接的・偶発的・結果的損害（データ損失、サービス停止、第三者との紛争等を含む）についても、著作権者は一切の責任を負いません。
+- 本プロジェクトを第三者の Web サイトやサービスに対して利用する際は、利用者自身の責任において適用法令および対象サービスの利用規約を遵守してください。
+
+### 6. ライセンスの改定および優先言語
+- 著作権者は、本ライセンスの内容を予告なく更新・改定することがあります。改定後のライセンスは、改定後に公開・配布されるバージョンに適用されます。
+- 本ライセンスの日本語版と英語版の間に解釈の相違が生じた場合は、**日本語版を優先**するものとします。
+
+---
+
+## English Version (Reference Translation)
+
+This license governs the use, reproduction, modification, redistribution, and public deployment of this software and all associated files and documentation (hereinafter referred to as the "Project"). By using, modifying, redistributing, or deploying the Project, you agree to be bound by all terms and conditions of this license.
+
+### 1. Permitted Uses (Non-Commercial Use & Modification)
+Subject to the conditions of this license, you are freely permitted to do the following for **non-commercial purposes only**, without prior permission:
+- Use, run, study, test, and inspect the Project for personal or educational purposes.
+- Copy, modify, and create derivative works based on the Project.
+- Redistribute the Project or make it accessible to third parties over a network for non-commercial purposes, provided that you strictly comply with all requirements in Section 3.
+
+### 2. Prohibition of Commercial Use
+Without prior explicit written permission (including via email or other electronic communication) from the copyright holder (満俺電池), you may not use the Project or any modified version thereof for any direct or indirect commercial purpose. Prohibited commercial uses include, but are not limited to:
+- Selling the Project, offering it for a fee, or incorporating it into any paid service, subscription, or members-only offering.
+- Operating the Project on websites or services intended to generate monetary revenue, including via advertisements (e.g., banner ads, affiliate links), donations/tips tied to access, or sponsorships.
+- Using the Project for business or organizational operations by any company, corporation, sole proprietorship, or other entity (including internal workplace tools or services provided to clients).
+
+### 3. Source Code Disclosure & Attribution (Network Copyleft)
+If you **redistribute** all or part of the Project (whether modified or unmodified), or if you **make it publicly accessible or available to third parties over a network** (including operating it as a web service, web proxy, API server, or hosted application), you must fulfill **all** of the following obligations:
+1. **Free Disclosure of Complete Source Code**
+   - You must make the complete corresponding source code of the exact version you distribute or operate (including configuration files and scripts necessary to build and deploy it) publicly available free of charge in an easily accessible manner (such as a public repository on GitHub).
+   - The disclosed source code must be licensed under the exact same terms as this license.
+   - Publishing only obfuscated or minified code that effectively prevents reading or modification does not satisfy this source code disclosure requirement.
+2. **Copyright Notice and Repository Link**
+   - You must clearly retain and display attribution to the original copyright holder ("満俺電池"), the full text of this license, and a link to the original repository in both your distribution and a location easily visible to end users of your hosted service (such as the footer, settings panel, or README).
+3. **Notice of Modifications**
+   - If you have modified the Project, you must clearly state that changes were made to the original Project.
+
+### 4. Termination
+Any violation of the terms of this license automatically terminates all rights granted to you under this license. Upon notification from the copyright holder, you must promptly cure the violation or cease all distribution and operation of the Project.
+
+### 5. Disclaimer of Warranty and Limitation of Liability
+- THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, CONTINUOUS OPERATION, OR SECURITY.
+- IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING DATA LOSS, SERVICE INTERRUPTION, OR DISPUTES WITH THIRD PARTIES) ARISING IN ANY WAY OUT OF THE USE, INABILITY TO USE, MODIFICATION, OR OPERATION OF THE PROJECT.
+- When using the Project to access third-party websites or services, you are solely responsible for complying with all applicable laws and the terms of service of those third-party services.
+
+### 6. License Updates and Governing Language
+- The copyright holder reserves the right to update or revise this license without prior notice. Updated terms apply to versions released or distributed after the revision.
+- In the event of any discrepancy or conflict in interpretation between the Japanese version and the English version of this license, **the Japanese version shall prevail**.
