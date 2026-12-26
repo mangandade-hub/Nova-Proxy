@@ -1,12 +1,12 @@
 {
   "name": "nova-proxy",
   "private": true,
-  "version": "3.0.0",
+  "version": "3.2.0",
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "check": "node --check src/index.js && node --check public/app.js && node --check public/sw.js && node --check public/nova-boot.js && node --check public/ad-stub.js && node --check public/worker-boot.js"
+    "check": "node --check src/index.js && node --check public/app.js && node --check public/sw.js && node --check public/nova-boot.js && node --check public/ad-stub.js"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
