@@ -1,85 +1,127 @@
 # Custom Non-Commercial Copyleft License
 
-Copyright (c) 2026 満俺電池
+Copyright (c) 2026 満俺電池 (mangandenti)
+Original Repository: https://github.com/mangandenti0/Nova-Proxy
 
 ---
 
 ## 日本語版（正本）
 
-本ライセンスは、本ソフトウェアおよび関連するすべてのファイル・ドキュメント（以下「本プロジェクト」）の利用、複製、改変、再配布、および公開に関する条件を定めるものです。本プロジェクトを利用・改変・公開した時点で、本ライセンスのすべての条項に同意したものとみなします。
+本ライセンスは、本ソフトウェアおよび関連するすべてのファイル・ドキュメント（以下「本プロジェクト」）の利用、複製、改変、再配布、および公開に関する条件を定めるものです。本プロジェクトを利用・改変・再配布・公開した時点で、本ライセンスのすべての条項に同意したものとみなします。
 
 ### 1. 許可される行為（非商用利用・改変）
 以下の行為は、非商用目的に限り、事前の許可なく自由に行うことができます。
 - 個人的な利用、学習、検証、研究目的での実行および閲覧
 - 本プロジェクトの複製、改変、および派生ソフトウェアの作成
+- 教育機関に所属する生徒・学生自身が、個人的な学習・研究・課題・検証の目的で行う利用、複製、および改変
 - 非商用目的での再配布、またはネットワークを通じた第三者への公開・提供（ただし第 3 条の条件をすべて満たす必要があります）
 
-### 2. 商用利用の禁止
-著作権者（満俺電池）の事前の書面（メール等の電子的手段を含む）による明示的な許可なく、本プロジェクトまたはその改変版を直接的・間接的を問わず商用目的で利用することを禁止します。商用利用には以下が含まれますが、これらに限定されません。
+### 2. 商用利用および組織・教員による利用の禁止
+著作権者（満俺電池 / mangandenti）の事前の書面（メール等の電子的手段を含む）による明示的な許可なく、本プロジェクトまたはその改変版を直接的・間接的（第三者を介した代理運用や名義貸し等を含む）を問わず、商用目的、または組織的・業務的な目的で利用することを禁止します。禁止される利用には以下が含まれますが、これらに限定されません。
 - 本プロジェクトを有料で販売・提供すること、または有料サービス・サブスクリプション・会員限定サービスへ組み込むこと
-- 広告（アフィリエイト、バナー広告等）の掲載、投げ銭、スポンサー収益など、金銭的利益を得ることを目的としたサイト・サービスでの運用
+- 広告（アフィリエイト、バナー広告等）の掲載、アクセスや機能解放を対価とする投げ銭、スポンサー収益など、金銭的利益を得ることを目的としたサイト・サービスでの運用
 - 企業、法人、個人事業主、その他営利・非営利を問わない団体における業務利用（社内ツールとしての運用や顧客への提供を含む）
+- 教育機関（学校、大学、塾等）およびその教員・講師・職員による利用、改変、配布、または導入（授業教材としての利用、指導・評価、校務システムとしての運用等を含む）
+
+※なお、生徒・学生が第 1 条に基づき個人的に改変・学習したものについて、教員や学校側が組織的に再利用・再配布・授業へ組み込むことも禁止されます。
 
 ### 3. ソースコード開示義務およびクレジット表記（ネットワーク・コピーレフト）
-本プロジェクトの全部または一部（改変の有無を問いません）を**再配布する場合**、または**ネットワーク越しに第三者へ公開・提供する場合**（Web サービス、Web プロキシ、API サーバー、ホスティング等としての運用を含みます）は、以下の条件を**すべて**満たす必要があります。
-1. **完全なソースコードの無償公開**
-   - 実際に配布または運用しているバージョンと一致する完全なソースコード（ビルドやデプロイに必要な設定ファイル・スクリプト等を含む）を、第三者が無償かつ容易に取得できる形（GitHub 等の公開リポジトリなど）で公開すること。
-   - 公開するソースコードにも、本ライセンスと同一のライセンス条件を適用すること。
-   - ソースコードを意図的に難読化・圧縮した状態のみを公開し、改変・解析を実質的に妨げる形での公開は、ソースコード開示義務を満たさないものとします。
-2. **著作権表示およびリンクの明記**
-   - 元の著作権者である「満俺電池」のクレジット表記、本ライセンスの全文、および元のリポジトリへのリンクを、配布物内および公開サービスの利用者が確認できる場所（フッター、設定画面、README 等）に明記すること。
-3. **改変箇所の明示**
-   - 本プロジェクトを改変した場合は、元のプロジェクトから改変を行った旨を明記すること。
+- **無改変のまま利用・運用する場合の特例：** 元のリポジトリを fork し、コードを改変せず現状のまま利用・公開・運用する場合は、本条に基づく追加のソースコード開示や改変の明示は問いません（ただし、第 2 条の商用・教員利用の禁止および元の著作権表示・本ライセンスの維持は適用されます）。
 
-### 4. 権利の終了
-本ライセンスのいずれかの条項に違反した場合、本ライセンスによって付与されたすべての権利は自動的に終了します。著作権者からの通知後、速やかに違反状態を是正し、該当する配布物または公開サービスを停止する必要があります。
+本プロジェクトの全部または一部を**改変して再配布する場合**、または**ネットワーク越しに第三者へ公開・提供する場合**（Web サービス、Web プロキシ、API サーバー、ミラーサイト、ホスティング等としての運用を含みます）は、以下の条件を**すべて**満たす必要があります。
+1. **完全なソースコードの無償公開**
+   - 実際に配布または運用しているバージョンと一致する完全なソースコード（フロントエンド・バックエンド・プロキシ処理等を含むシステム全体、およびビルド・デプロイに必要な構成ファイル・スクリプト等）を、第三者が無償かつ容易に取得できる形（GitHub 等の公開リポジトリなど）で公開すること。
+   - 公開するソースコードにも、本ライセンスと同一のライセンス条件を適用すること。本ライセンスの削除・改ざん・別のライセンスへの置き換えは禁止します。
+   - ソースコードを意図的に難読化・圧縮した状態のみを公開し、改変・解析を実質的に妨げる形での公開は、ソースコード開示義務を満たさないものとします。
+2. **`.env` 等の環境設定・確認要請および個人情報の取り扱い**
+   - `.env` ファイル、API キー、認証情報、秘密鍵等の環境設定・機密情報は公開する必要はなく、これらのダミーファイルやサンプルファイルの公開義務もありません。
+   - ただし、本プロジェクトの動作確認およびライセンス遵守の確認のため、`.env` 等で Web サイトへのアクセスパスワードを設定している場合、著作権者から要請があったときは、**そのアクセスパスワード**を非公開の手段（メール・DM 等）で速やかに開示すること。
+   - アクセスパスワード以外の情報についても、著作権者は必要に応じて確認のため提示を求めることがあります。通常、これらについては利用者が拒否した場合には無理に開示を求めませんが、**ライセンス違反の合理的な疑いがある場合等、著作権者が確認のため必要と判断し正式に要請した場合は、速やかにこれに応じること**。
+   - 上記の開示時において、個人情報や秘密鍵・API キー等の直接的な認証情報は、原則として伏せ字・削除した状態で構いません。**ただし、ライセンス違反が認められ、その事実確認・是正または法的手続きにおいて必要不可欠な範囲については、この限りではありません。**
+   - **個人情報は厳重に秘密保持すること。** ソースコード公開時および上記開示対応時のいずれにおいても、不要な個人情報や秘密情報（氏名・メールアドレス・IP アドレス・トークン等）は含めない（削除または伏せ字にする）ものとします。
+3. **著作権表示およびリンクの明記**
+   - 元の著作権者である「満俺電池」または「mangandenti」のいずれかのクレジット表記、本ライセンスの全文（または参照可能な URL）、および元のリポジトリへのリンクを、配布物内および公開サービスの利用者が視認できる場所（フッター、設定画面、README 等）に明記すること。
+4. **改変の明示**
+   - 本プロジェクトを改変した場合は、元のプロジェクトから改変を行った旨および主な変更内容を明記すること。
+
+### 4. 権利の終了・是正・法的対処
+- 本ライセンスのいずれかの条項に違反した場合、本ライセンスによって付与されたすべての権利は自動的に終了します。著作権者からの通知後、速やかに違反状態を是正するか、該当する配布物または公開サービスを停止する必要があります。なお、通知から 30 日以内に違反状態が完全に是正された場合、権利は回復するものとします（ただし重大または悪質な違反を除きます）。
+- **悪質な利用・権利侵害への対処：** 本ライセンスに違反する悪用、法令違反、または著作権者の権利・信用を害する行為を確認した場合、著作権者は、**すでに fork・複製・公開されているリポジトリや派生サービスを含め**、事前の予告なく削除要請（ホスティング事業者への権利侵害通知・DMCA 通知等を含む）、利用停止要請、その他民事・刑事上の法的措置を講じることがあります。
 
 ### 5. 免責事項および無保証
 - 本プロジェクトは「現状のまま（AS IS）」で提供され、明示・黙示を問わず、商品性、特定目的への適合性、権利の非侵害、動作の継続性や安全性について一切の保証を行いません。
 - 本プロジェクトの利用、利用不能、または改変・運用によって生じたいかなる直接的・間接的・偶発的・結果的損害（データ損失、サービス停止、第三者との紛争等を含む）についても、著作権者は一切の責任を負いません。
 - 本プロジェクトを第三者の Web サイトやサービスに対して利用する際は、利用者自身の責任において適用法令および対象サービスの利用規約を遵守してください。
 
-### 6. ライセンスの改定および優先言語
-- 著作権者は、本ライセンスの内容を予告なく更新・改定することがあります。改定後のライセンスは、改定後に公開・配布されるバージョンに適用されます。
+### 6. ライセンスの改定・準拠法・優先言語
+- 著作権者は、悪用への対策や規約の明確化等のため、本ライセンスの内容を更新・改定することがあります。改定は、本リポジトリ上でのライセンス文書の更新をもって効力を生じます。
+- 改定後のライセンスは、**改定日以降に元のリポジトリから新たに取得・利用・複製・fork（分岐）されるすべてのバージョン（過去に公開されたバージョンを含みます）に適用**されます。
+- 改定前にすでに正当に fork または取得されていたバージョンについては、**当該 fork または取得時点のライセンス、あるいは改定後の最新ライセンスのいずれかに合致していればよい**ものとします。ただし、改定日以降に元のリポジトリから新たにコードを取り込む場合（pull / merge / rebase 等）や、最新バージョンへ更新する場合は、改定後の最新ライセンスが適用されます。また、第 4 条に基づく悪質な違反への法的対処は、取得・fork の時期を問わず適用されます。
+- 本ライセンスは日本法に準拠して解釈されるものとします。
 - 本ライセンスの日本語版と英語版の間に解釈の相違が生じた場合は、**日本語版を優先**するものとします。
+
+### 7. AI を活用した開発に関する注記
+- 本プロジェクトは開発にあたって AI を活用しています。**AI は指示していなくても学習済みの既知の手法に似たコードを出力することがあるため、既存のシステムと似ている場合があります。**
 
 ---
 
 ## English Version (Reference Translation)
 
-This license governs the use, reproduction, modification, redistribution, and public deployment of this software and all associated files and documentation (hereinafter referred to as the "Project"). By using, modifying, redistributing, or deploying the Project, you agree to be bound by all terms and conditions of this license.
+Copyright (c) 2026 満俺電池 (mangandenti)
+Original Repository: https://github.com/mangandenti0/Nova-Proxy
+
+This license governs the use, reproduction, modification, redistribution, and public deployment of this software and all associated files and documentation (hereinafter referred to as the "Project"). By using, modifying, redistributing, or publicly deploying the Project, you agree to be bound by all terms and conditions of this license.
 
 ### 1. Permitted Uses (Non-Commercial Use & Modification)
 Subject to the conditions of this license, you are freely permitted to do the following for **non-commercial purposes only**, without prior permission:
-- Use, run, study, test, and inspect the Project for personal or educational purposes.
+- Use, run, study, test, and inspect the Project for personal, learning, verification, or research purposes.
 - Copy, modify, and create derivative works based on the Project.
-- Redistribute the Project or make it accessible to third parties over a network for non-commercial purposes, provided that you strictly comply with all requirements in Section 3.
+- Use, copy, and modify the Project as a student enrolled in an educational institution for personal learning, research, assignments, or verification purposes.
+- Redistribute the Project or make it accessible to third parties over a network for non-commercial purposes, provided that you comply with all requirements in Section 3.
 
-### 2. Prohibition of Commercial Use
-Without prior explicit written permission (including via email or other electronic communication) from the copyright holder (満俺電池), you may not use the Project or any modified version thereof for any direct or indirect commercial purpose. Prohibited commercial uses include, but are not limited to:
+### 2. Prohibition of Commercial, Organizational, and Educator Use
+Without prior explicit written permission (including via email or other electronic communication) from the copyright holder (満俺電池 / mangandenti), you may not use the Project or any modified version thereof, directly or indirectly (including proxy operation or lending of names through third parties), for any commercial, organizational, or business purpose. Prohibited uses include, but are not limited to:
 - Selling the Project, offering it for a fee, or incorporating it into any paid service, subscription, or members-only offering.
-- Operating the Project on websites or services intended to generate monetary revenue, including via advertisements (e.g., banner ads, affiliate links), donations/tips tied to access, or sponsorships.
-- Using the Project for business or organizational operations by any company, corporation, sole proprietorship, or other entity (including internal workplace tools or services provided to clients).
+- Operating the Project on websites or services intended to generate monetary revenue, including via advertisements (e.g., banner ads, affiliate links), donations/tips tied to access or features, or sponsorships.
+- Using the Project for business or organizational operations by any company, corporation, sole proprietorship, or other entity, whether for-profit or non-profit (including internal workplace tools or services provided to clients).
+- Use, modification, distribution, or deployment by educational institutions (schools, universities, cram schools, etc.) and their teachers, instructors, or staff (including use as classroom materials, instruction, grading, or school administration systems).
+
+*Note: Even if a student has personally modified or studied the Project under Section 1, teachers or educational institutions are prohibited from organizationally reusing, redistributing, or incorporating it into classes.*
 
 ### 3. Source Code Disclosure & Attribution (Network Copyleft)
-If you **redistribute** all or part of the Project (whether modified or unmodified), or if you **make it publicly accessible or available to third parties over a network** (including operating it as a web service, web proxy, API server, or hosted application), you must fulfill **all** of the following obligations:
-1. **Free Disclosure of Complete Source Code**
-   - You must make the complete corresponding source code of the exact version you distribute or operate (including configuration files and scripts necessary to build and deploy it) publicly available free of charge in an easily accessible manner (such as a public repository on GitHub).
-   - The disclosed source code must be licensed under the exact same terms as this license.
-   - Publishing only obfuscated or minified code that effectively prevents reading or modification does not satisfy this source code disclosure requirement.
-2. **Copyright Notice and Repository Link**
-   - You must clearly retain and display attribution to the original copyright holder ("満俺電池"), the full text of this license, and a link to the original repository in both your distribution and a location easily visible to end users of your hosted service (such as the footer, settings panel, or README).
-3. **Notice of Modifications**
-   - If you have modified the Project, you must clearly state that changes were made to the original Project.
+- **Exception for Unmodified Forks:** If you fork the original repository and use, publish, or operate the code as-is without modification, no additional source code disclosure or notice of modifications under this Section is required (however, the prohibitions on commercial and educator use in Section 2, as well as retaining the original copyright notice and this license, still apply).
 
-### 4. Termination
-Any violation of the terms of this license automatically terminates all rights granted to you under this license. Upon notification from the copyright holder, you must promptly cure the violation or cease all distribution and operation of the Project.
+If you **modify and redistribute** all or part of the Project, or **make it publicly accessible or available to third parties over a network** (including operating it as a web service, web proxy, API server, mirror site, or hosted application), you must fulfill **all** of the following obligations:
+1. **Free Disclosure of Complete Source Code**
+   - You must make the complete corresponding source code of the exact version you distribute or operate (including the entire system such as frontend, backend, and proxy processing, as well as configuration files and scripts necessary to build and deploy it) publicly available free of charge in an easily accessible manner (such as a public repository on GitHub).
+   - The disclosed source code must be licensed under the exact same terms as this license. Deleting, altering, or replacing this license with another license is prohibited.
+   - Publishing only intentionally obfuscated or minified code that effectively prevents modification or analysis does not satisfy this source code disclosure requirement.
+2. **Handling of `.env` Configurations, Verification Requests, and Personal Information**
+   - Environment configurations and sensitive information such as `.env` files, API keys, credentials, and private keys do not need to be publicly disclosed, and there is no obligation to publish dummy or sample files for them.
+   - However, if an access password for the website is set via `.env` or similar configuration, upon request by the copyright holder for verification of compliance with this license, **that access password** must be promptly disclosed via a private channel (such as email or direct message).
+   - The copyright holder may also request additional information as needed for verification. Normally, if you decline to provide such additional information, the copyright holder will not insist on its disclosure; however, **if the copyright holder formally requests it as necessary for verification (such as when there is a reasonable suspicion of a license violation), you must promptly comply**.
+   - In the disclosures above, personal information and direct credentials such as private keys or API keys may generally be redacted or removed. **However, this exception does not apply to the extent disclosure is strictly necessary to verify or remedy a confirmed license violation or to comply with formal legal proceedings.**
+   - **Personal information must be kept strictly confidential.** In both public source code disclosure and any disclosure response above, unnecessary personal information and secrets (such as names, email addresses, IP addresses, or tokens) must be excluded (removed or redacted).
+3. **Copyright Notice and Repository Link**
+   - You must clearly retain and display attribution to the original copyright holder (either "満俺電池" or "mangandenti"), the full text of this license (or an accessible URL to it), and a link to the original repository in both your distribution and a location visible to end users of your hosted service (such as the footer, settings panel, or README).
+4. **Notice of Modifications**
+   - If you have modified the Project, you must clearly state that changes were made to the original Project and summarize the main modifications.
+
+### 4. Termination, Cure, and Legal Action
+- Any violation of the terms of this license automatically terminates all rights granted to you under this license. Upon notification from the copyright holder, you must promptly cure the violation or cease all distribution and operation of the Project. If the violation is completely cured within 30 days of notification, your rights under this license shall be reinstated (except in cases of serious or malicious violation).
+- **Action Against Malicious Use and Infringement:** If the copyright holder identifies malicious use, legal violations, or actions that harm the rights or reputation of the copyright holder in breach of this license, the copyright holder may, without prior notice, issue takedown requests (including infringement notices and DMCA notices to hosting providers), demand cessation of use, and take other civil or criminal legal action, **including against repositories and derivative services that have already been forked, copied, or published**.
 
 ### 5. Disclaimer of Warranty and Limitation of Liability
 - THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, CONTINUOUS OPERATION, OR SECURITY.
-- IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING DATA LOSS, SERVICE INTERRUPTION, OR DISPUTES WITH THIRD PARTIES) ARISING IN ANY WAY OUT OF THE USE, INABILITY TO USE, MODIFICATION, OR OPERATION OF THE PROJECT.
+- IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES (INCLUDING DATA LOSS, SERVICE INTERRUPTION, OR DISPUTES WITH THIRD PARTIES) ARISING IN ANY WAY OUT OF THE USE, INABILITY TO USE, MODIFICATION, OR OPERATION OF THE PROJECT.
 - When using the Project to access third-party websites or services, you are solely responsible for complying with all applicable laws and the terms of service of those third-party services.
 
-### 6. License Updates and Governing Language
-- The copyright holder reserves the right to update or revise this license without prior notice. Updated terms apply to versions released or distributed after the revision.
-- In the event of any discrepancy or conflict in interpretation between the Japanese version and the English version of this license, **the Japanese version shall prevail**.
+### 6. License Updates, Governing Law, and Governing Language
+- The copyright holder may update or revise this license to address misuse, clarify terms, or for similar reasons. Revisions take effect upon updating the license document in this repository.
+- Updated license terms apply to **all versions (including previously released versions) newly obtained, used, copied, or forked from the original repository on or after the revision date**.
+- Versions legitimately forked or obtained prior to the revision date **need only comply with either the license in effect at the time of that fork/acquisition or the latest revised license**. However, if you incorporate new code from the original repository (e.g., via pull, merge, or rebase) or update to a newer version on or after the revision date, the latest revised license shall apply. Additionally, legal action against malicious violations under Section 4 applies regardless of when the version was obtained or forked.
+- This license shall be governed by and construed in accordance with the laws of Japan.
+- In the event of any discrepancy or conflict in interpretation between the Japanese version and this English version, **the Japanese version shall prevail**.
+
+### 7. Notice Regarding AI-Assisted Development
+- This Project was developed with the assistance of AI. **Because AI may output code resembling known, learned techniques even without being instructed to do so, parts of the code may resemble existing systems.**
